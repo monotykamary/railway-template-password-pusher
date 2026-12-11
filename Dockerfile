@@ -1,4 +1,4 @@
-FROM docker.io/pglombardo/pwpush:2.17.2@sha256:0fa747bb32c73141a54fc8584be7c092252d6fa631c6cab951df431e9d8e711a
+FROM docker.io/pglombardo/pwpush:2.20.1@sha256:e1c6c0c517d74965ddc462621c8ee89b4bc8bee219a85040e4e1183dacb12f95
 
 USER root
 RUN apk add --no-cache su-exec
